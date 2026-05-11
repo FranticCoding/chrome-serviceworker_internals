@@ -1,0 +1,2465 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)chrome://serviceworker-internals/ -->
+<html dir="ltr" lang="en" class=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <title>chrome://serviceworker-internals</title>
+  <link rel="stylesheet" href="chrome://resources/css/md_colors.css">
+  <link rel="stylesheet" href="chrome://resources/css/text_defaults.css">
+  <link rel="stylesheet" href="chrome://resources/css/widgets.css">
+  <link rel="stylesheet" href="chrome://serviceworker-internals/serviceworker_internals.css">
+</head>
+<body>
+  <h1>ServiceWorker</h1>
+  <div class="content">
+    <div id="serviceworker-options"><!---->
+    <cr-checkbox><template shadowrootmode="open"><!---->
+<div id="checkbox" role="checkbox" aria-describedby="ariaDescription" tabindex="0" aria-disabled="false" aria-checked="false" aria-labelledby="labelContainer">
+  <!-- Inline SVG paints faster than loading it from a separate file. -->
+  <svg id="checkmark" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="m10.192 2.121-6.01 6.01-2.121-2.12L1 7.07l2.121 2.121.707.707.354.354 7.071-7.071-1.06-1.06Z">
+  </path></svg>
+  <div id="hover-layer"></div>
+<cr-ripple id="ink" recenters="" class="circle"><template shadowrootmode="open"><!----></template></cr-ripple></div>
+<div id="labelContainer" part="label-container">
+  <slot></slot>
+</div>
+<div id="ariaDescription" aria-hidden="true"><!--?lit$900672872$--></div></template>
+      Open DevTools window and pause JavaScript execution on Service Worker
+      startup for debugging.
+    </cr-checkbox></div>
+    <div id="serviceworker-list"><div data-partition-id="0"><!---->
+    <div class="serviceworker-summary">
+      <span>
+        <!--?lit$900672872$-->
+          <span>Registrations in: </span>
+          <span><!--?lit$900672872$-->C:\Users\devin\AppData\Local\Google\Chrome\User Data\Default</span>
+        
+      </span>
+      <span>(<!--?lit$900672872$-->18)</span>
+    </div>
+    <!--?lit$900672872$--><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="186">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://aabcgdmkeabbnleenpncegpcngjpnjkc/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://aabcgdmkeabbnleenpncegpcngjpnjkc</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://aabcgdmkeabbnleenpncegpcngjpnjkc</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->186</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://aabcgdmkeabbnleenpncegpcngjpnjkc/scripts/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->717</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->48784</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="197">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://adbacgifemdbhdkfppmeilbgppmhaobf/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://adbacgifemdbhdkfppmeilbgppmhaobf</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://adbacgifemdbhdkfppmeilbgppmhaobf</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->197</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://adbacgifemdbhdkfppmeilbgppmhaobf/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->783</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->45796</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="4">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://cfidkbgamfhdgmedldkagjopnbobdmdn/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://cfidkbgamfhdgmedldkagjopnbobdmdn</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://cfidkbgamfhdgmedldkagjopnbobdmdn</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->4</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://cfidkbgamfhdgmedldkagjopnbobdmdn/service-worker-loader.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->4</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="198">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://elicpjhcidhpjomhibiffojpinpmmpil/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://elicpjhcidhpjomhibiffojpinpmmpil</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://elicpjhcidhpjomhibiffojpinpmmpil</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->198</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://elicpjhcidhpjomhibiffojpinpmmpil/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->784</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->47684</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="192">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://fcfdegencfkkpphgkogonmpckeofhgko/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://fcfdegencfkkpphgkogonmpckeofhgko</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://fcfdegencfkkpphgkogonmpckeofhgko</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->192</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://fcfdegencfkkpphgkogonmpckeofhgko/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->751</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->31632</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="0">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://fignfifoniblkonapihmkfakmlgkbkcf/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://fignfifoniblkonapihmkfakmlgkbkcf</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://fignfifoniblkonapihmkfakmlgkbkcf</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->0</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://fignfifoniblkonapihmkfakmlgkbkcf/service_worker.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="9">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://fkepacicchenbjecpbpbclokcabebhah/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://fkepacicchenbjecpbpbclokcabebhah</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://fkepacicchenbjecpbpbclokcabebhah</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->9</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://fkepacicchenbjecpbpbclokcabebhah/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->9</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="79">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://ghkdkllgoehcklnpajjjmfoaokabfdfm/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://ghkdkllgoehcklnpajjjmfoaokabfdfm</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://ghkdkllgoehcklnpajjjmfoaokabfdfm</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->79</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://ghkdkllgoehcklnpajjjmfoaokabfdfm/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->176</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="182">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://glngapejbnmnicniccdcemghaoaopdji/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://glngapejbnmnicniccdcemghaoaopdji</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://glngapejbnmnicniccdcemghaoaopdji</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->182</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://glngapejbnmnicniccdcemghaoaopdji/background.93e42914.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->693</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->44196</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="200">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://gngocbkfmikdgphklgmmehbjjlfgdemm/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://gngocbkfmikdgphklgmmehbjjlfgdemm</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://gngocbkfmikdgphklgmmehbjjlfgdemm</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->200</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://gngocbkfmikdgphklgmmehbjjlfgdemm/worker/service-worker.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->794</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->40392</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="152">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://inomeogfingihgjfjlpeplalcfajhgai/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://inomeogfingihgjfjlpeplalcfajhgai</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://inomeogfingihgjfjlpeplalcfajhgai</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->152</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://inomeogfingihgjfjlpeplalcfajhgai/event_page_binary.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->507</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="147">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://mmioliijnhnoblpgimnlajmefafdfilb/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://mmioliijnhnoblpgimnlajmefafdfilb</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://mmioliijnhnoblpgimnlajmefafdfilb</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->147</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://mmioliijnhnoblpgimnlajmefafdfilb/background.bundle.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->477</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="201">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://mnjggcdmjocbbbhaepdhchncahnbgone/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://mnjggcdmjocbbbhaepdhchncahnbgone</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://mnjggcdmjocbbbhaepdhchncahnbgone</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->201</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://mnjggcdmjocbbbhaepdhchncahnbgone/js/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->795</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="202">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://nfadicbbecgbdbgbibgflooojfbolpgk/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://nfadicbbecgbdbgbibgflooojfbolpgk</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://nfadicbbecgbdbgbibgflooojfbolpgk</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->202</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://nfadicbbecgbdbgbibgflooojfbolpgk/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->796</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->46424</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$--><!---->
+        <div class="serviceworker-clients">
+          <div>Client: </div>
+          <div class="serviceworker-client">
+            <div>ID: <!--?lit$900672872$-->4b9c0883-2464-4ea5-803c-3c515103c8bc</div>
+            <div>URL: <!--?lit$900672872$--></div>
+          </div>
+        </div>
+      <!----><!---->
+        <div class="serviceworker-clients">
+          <div>Client: </div>
+          <div class="serviceworker-client">
+            <div>ID: <!--?lit$900672872$-->8b605fbf-5861-4b7b-84d5-aca72ee339a9</div>
+            <div>URL: <!--?lit$900672872$-->chrome-extension://nfadicbbecgbdbgbibgflooojfbolpgk/offscreen.html</div>
+          </div>
+        </div>
+      <!---->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="84">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://nfnpoaaallnibpcejlobbajnohipmhnd/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://nfnpoaaallnibpcejlobbajnohipmhnd</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://nfnpoaaallnibpcejlobbajnohipmhnd</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->84</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://nfnpoaaallnibpcejlobbajnohipmhnd/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->195</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="199">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://nkeimhogjdpnpccoofpliimaahmaaome/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://nkeimhogjdpnpccoofpliimaahmaaome</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://nkeimhogjdpnpccoofpliimaahmaaome</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->199</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->STOPPED</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://nkeimhogjdpnpccoofpliimaahmaaome/thunk.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->791</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->0</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->-1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->-2</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+            <cr-button data-command="start" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+              Start
+            </cr-button>
+          
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="203">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->chrome-extension://pejdijmoenmkgeppbflobdenhhabjlaj/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://pejdijmoenmkgeppbflobdenhhabjlaj</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->chrome-extension://pejdijmoenmkgeppbflobdenhhabjlaj</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->203</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->DOES_NOT_EXIST</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->NO_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->chrome-extension://pejdijmoenmkgeppbflobdenhhabjlaj/background.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->797</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->12712</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!----><!---->
+      <div class="serviceworker-item">
+        <!--?lit$900672872$-->
+    <div class="serviceworker-registration" data-registration-id="204">
+      <div class="serviceworker-scope">
+        <span>Scope:</span>
+        <span class="value"><!--?lit$900672872$-->https://luna.amazon.com/</span>
+      </div>
+      <!-- Storage Partitioning -->
+      <!--?lit$900672872$-->
+        <div class="serviceworker-storage-key-wrapper">
+          Storage key:
+          <div class="serviceworker-storage-key">
+            <div class="serviceworker-origin">
+              <span>Origin:</span>
+              <span class="value"><!--?lit$900672872$-->https://luna.amazon.com</span>
+            </div>
+            <div class="serviceworker-top-level-site">
+              <span>Top level site:</span>
+              <span class="value"><!--?lit$900672872$-->https://amazon.com</span>
+            </div>
+            <div class="serviceworker-ancestor-chain-bit">
+              <span>Ancestor chain bit:</span>
+              <span class="value"><!--?lit$900672872$-->SameSite</span>
+            </div>
+            <!--?lit$900672872$-->
+          </div>
+        </div>
+      
+      <!-- Storage Partitioning ends -->
+      <div class="serviceworker-rid">
+        <span>Registration ID:</span>
+        <span><!--?lit$900672872$-->204</span>
+        <span hidden="">(unregistered)</span>
+      </div>
+      <div class="serviceworker-navigation-preload-enabled">
+        <span>Navigation preload enabled:</span>
+        <span><!--?lit$900672872$-->false</span>
+      </div>
+      <div class="serviceworker-navigation-preload-header-length">
+        <span>Navigation preload header length:</span>
+        <span><!--?lit$900672872$-->4</span>
+      </div>
+
+      <!--?lit$900672872$-->
+        <div>
+          Active worker:
+          <!--?lit$900672872$-->
+    <div class="serviceworker-version">
+      <div class="serviceworker-status">
+        <span>Installation Status:</span>
+        <span class="value"><!--?lit$900672872$-->ACTIVATED</span>
+      </div>
+      <div class="serviceworker-running-status">
+        <span>Running Status:</span>
+        <span class="value"><!--?lit$900672872$-->RUNNING</span>
+      </div>
+      <div class="serviceworker-fetch-handler-existence">
+        <span>Fetch handler existence:</span>
+        <span><!--?lit$900672872$-->EXISTS</span>
+      </div>
+      <div class="serviceworker-fetch-handler-type">
+        <span>Fetch handler type:</span>
+        <span><!--?lit$900672872$-->EMPTY_FETCH_HANDLER</span>
+      </div>
+      <!--?lit$900672872$-->
+      <div class="serviceworker-script_url">
+        <span>Script:</span>
+        <span><!--?lit$900672872$-->https://luna.amazon.com/sw.js</span>
+      </div>
+      <div class="serviceworker-vid">
+        <span>Version ID:</span>
+        <span class="value"><!--?lit$900672872$-->798</span>
+      </div>
+      <div class="serviceworker-pid">
+        <span>Renderer process ID:</span>
+        <span class="value"><!--?lit$900672872$-->36584</span>
+      </div>
+      <div class="serviceworker-tid">
+        <span>Renderer thread ID:</span>
+        <span><!--?lit$900672872$-->1</span>
+      </div>
+      <div class="serviceworker-rid">
+        <span>DevTools agent route ID:</span>
+        <span><!--?lit$900672872$-->8</span>
+      </div>
+      <!--?lit$900672872$--><!---->
+        <div class="serviceworker-clients">
+          <div>Client: </div>
+          <div class="serviceworker-client">
+            <div>ID: <!--?lit$900672872$-->7d63333e-1f99-4c5e-9e7d-2015368c2ad1</div>
+            <div>URL: <!--?lit$900672872$-->https://luna.amazon.com/?utm_source=homescreen&amp;utm_medium=shortcut</div>
+          </div>
+        </div>
+      <!---->
+      <div>
+        <div>Log:</div>
+        <textarea class="serviceworker-log" rows="3" readonly=""></textarea>
+      </div>
+      <div class="worker-controls">
+        <!--?lit$900672872$-->
+          <cr-button data-command="stop" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Stop
+          </cr-button>
+          <cr-button data-command="inspect" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Inspect
+          </cr-button>
+        
+      </div>
+    </div>
+        </div>
+      
+
+      <!--?lit$900672872$-->
+
+      <!--?lit$900672872$-->
+        <div class="registration-controls">
+          <cr-button data-command="unregister" role="button" tabindex="0" aria-disabled="false"><template shadowrootmode="open"><!---->
+<div id="background"></div>
+<slot id="prefixIcon" name="prefix-icon">
+</slot>
+<span id="content"><slot></slot></span>
+<slot id="suffixIcon" name="suffix-icon">
+</slot>
+<div id="hoverBackground" part="hoverBackground"></div></template>
+            Unregister
+          </cr-button>
+          <!--?lit$900672872$-->
+        </div>
+      
+    </div>
+      </div>
+    <!---->
+    <!--?lit$900672872$-->
+    <!--?lit$900672872$--><!--?--></div></div>
+  </div>
+  <script type="module" src="chrome://serviceworker-internals/serviceworker_internals.js"></script>
+
+
+</body></html>
